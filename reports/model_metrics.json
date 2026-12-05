@@ -1,0 +1,56 @@
+{
+  "n_requests": 10000,
+  "n_train": 8000,
+  "n_test": 2000,
+  "avg_candidate_blocks_per_request": 36.3,
+  "results": {
+    "conditional_logit": {
+      "top1": 39.8,
+      "top3": 68.6,
+      "top5": 80.2,
+      "valid_allocation_pct": 100.0
+    },
+    "random_forest": {
+      "top1": 34.7,
+      "top3": 63.65,
+      "top5": 75.5,
+      "valid_allocation_pct": 100.0
+    },
+    "rule_based": {
+      "top1": 35.15,
+      "top3": 64.2,
+      "top5": 76.9,
+      "valid_allocation_pct": 100.0
+    },
+    "random": {
+      "top1": 9.35,
+      "top3": 25.6,
+      "top5": 36.2,
+      "valid_allocation_pct": 100.0
+    }
+  },
+  "model_weights": {
+    "over_budget": -3.29,
+    "aisle_x_pref": 1.24,
+    "zone_distance": -1.142,
+    "ideal_row_distance": -1.089,
+    "center_x_pref": -1.071,
+    "rel_ideal_row_distance": -1.056,
+    "row_pos": 0.632,
+    "row_fill": 0.478,
+    "price": -0.316,
+    "rel_price": -0.316,
+    "center_offset": -0.246,
+    "rel_center_offset": -0.245,
+    "rel_neighbors_booked": -0.229,
+    "neighbors_booked": -0.228,
+    "is_aisle": -0.143,
+    "budget_slack": 0.025,
+    "middle_section": 0.01,
+    "group_size": -0.0,
+    "zone_any": 0.0,
+    "prefer_center": -0.0,
+    "prefer_aisle": -0.0
+  },
+  "train_seconds": 95.5
+}

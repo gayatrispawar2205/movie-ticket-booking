@@ -1,0 +1,26 @@
+{
+  "contention": {
+    "users": 150,
+    "succeeded": 1,
+    "rejected_409": 149,
+    "other": 0,
+    "passed": true
+  },
+  "rush": {
+    "users": 150,
+    "booked": 149,
+    "sold_out_for_group": 1,
+    "gave_up": 0,
+    "conflicts_retried": 34,
+    "seats_sold": 471,
+    "wall_time_s": 0.65,
+    "latency_ms_p50": 171.0,
+    "latency_ms_p95": 293.2
+  },
+  "integrity": {
+    "confirmed_bookings": 150,
+    "seats_checked": 473,
+    "double_booked_seats": 0,
+    "passed": true
+  }
+}
